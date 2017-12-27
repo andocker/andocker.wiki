@@ -1,6 +1,6 @@
 Welcome to the andocker wiki!
 
-Based on [Anbox](https://anbox.io/) work but trying to move android image to Docker.
+Based on [Anbox](https://anbox.io/) work but trying to move android image to Docker. Nope! It's not yet working :)
 
 # Prerequisites
 ## Android Binder/Ashmem driver
